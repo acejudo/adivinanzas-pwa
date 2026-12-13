@@ -6,7 +6,7 @@ Juega en: https://acejudo.github.io/adivinanzas-pwa/
 
 ## Cómo se juega
 
-Elige un mundo y escucha la adivinanza del gato (el altavoz la lee en voz alta). Toca la respuesta entre las cuatro opciones: si fallas, el gato te da una pista; si aciertas a la primera, ganas una ⭐. Al terminar un mundo se abre el siguiente.
+Elige un mundo y escucha la adivinanza del gato: la recita a maullidos, y con el altavoz la lee en voz alta. Toca la respuesta entre las cuatro opciones: si fallas, el gato te da una pista; si aciertas a la primera, ganas una ⭐. Al terminar un mundo se abre el siguiente.
 
 Hay 104 adivinanzas en ocho mundos: Frutas, La granja, Animales, En casa, El cielo, Cuerpo y ropa, Números y letras y Para mayores.
 

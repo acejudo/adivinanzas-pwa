@@ -2,7 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-8/4Q7p4FVHI2EduVp2VSH6C9tza9TdaXO4BGW4iL1lI='; style-src 'sha256-h6xBFNMLVm9wLnvIrU+rsxJKu8zx4g6hxd4EGE2HBJQ='; font-src 'self'; img-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-dqXrrLsvC8SQY1SorrErzZBhhKt54HI4tW8aVQamW0s='; style-src 'sha256-h6xBFNMLVm9wLnvIrU+rsxJKu8zx4g6hxd4EGE2HBJQ='; font-src 'self'; img-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#1b3f63">
 <meta name="description" content="El gato te dice adivinanzas y tú eliges la respuesta. Ocho mundos, desde frutas y animales hasta adivinanzas para mayores.">
@@ -205,7 +205,7 @@ main{flex:1;min-height:0;display:flex;flex-direction:column;align-items:center;p
   <div class="card">
     <button class="ib x" id="bClose" aria-label="Cerrar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
     <h2>Ajustes</h2>
-    <div class="row" id="rowVoice"><label for="oVoice">Leer en voz alta<small>El gato lee cada adivinanza y sus pistas</small></label><input type="checkbox" class="sw" id="oVoice"></div>
+    <div class="row" id="rowVoice"><label for="oVoice">Leer en voz alta<small>Con la voz del móvil, en vez de los maullidos del gato</small></label><input type="checkbox" class="sw" id="oVoice"></div>
     <div class="row"><label for="oSound">Sonido<small>Efectos y maullidos</small></label><input type="checkbox" class="sw" id="oSound"></div>
     <div class="row" id="rowVib"><label for="oVib">Vibración<small>Al acertar y al fallar</small></label><input type="checkbox" class="sw" id="oVib"></div>
     <div class="row"><label for="oAll">Todos los mundos abiertos<small>Para jugar a cualquiera sin terminar los anteriores</small></label><input type="checkbox" class="sw" id="oAll"></div>
@@ -279,7 +279,7 @@ function commit(s,w){
 /* ---------- estado y guardado ---------- */
 // w: mundo en pantalla (-1: mapa). last: mundo de la adivinanza en curso (miss y solved son de ella).
 // pos/run/best por mundo: adivinanza por la que vas, estrellas de esta vuelta y récord (-1: nunca completado).
-function fresh(opts){return{w:-1,last:-1,pos:Array(NW).fill(0),run:Array(NW).fill(0),best:Array(NW).fill(-1),miss:[],solved:false,seen:false,opts:opts?{...opts}:{voice:true,sound:true,vib:true,all:false}}}
+function fresh(opts){return{w:-1,last:-1,pos:Array(NW).fill(0),run:Array(NW).fill(0),best:Array(NW).fill(-1),miss:[],solved:false,seen:false,opts:opts?{...opts}:{tts:false,sound:true,vib:true,all:false}}}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
 /* Lo guardado se valida campo a campo y se reconstruye: otras páginas del mismo usuario.github.io comparten localStorage. */
 const int=(x,a,b)=>Number.isInteger(x)&&x>=a&&x<=b;
@@ -294,7 +294,7 @@ function check(d){
   if(d.last>=0&&d.miss.includes(ansIdx(d.last,d.pos[d.last])))return null;
   const o=d.opts&&typeof d.opts==='object'?d.opts:{};
   return{w:d.w,last:d.last,pos:d.pos.slice(),run:d.run.slice(),best:d.best.slice(),miss:d.miss.slice(),solved:d.solved,seen:d.seen===true,
-    opts:{voice:o.voice!==false,sound:o.sound!==false,vib:o.vib!==false,all:o.all===true}};
+    opts:{tts:o.tts===true,sound:o.sound!==false,vib:o.vib!==false,all:o.all===true}};
 }
 function load(){try{const d=check(JSON.parse(localStorage.getItem(KEY)||'null'));if(d)return d}catch(e){}return fresh()}
 
@@ -428,7 +428,8 @@ const plain=t=>t.replace(/[«»]/g,'').replace(/\p{Extended_Pictographic}/gu,'')
   .map((l,i,a)=>i<a.length-1&&!/[.,;:!?…]$/.test(l)?l+',':l).join(' ');
 // auto: lectura que hace el gato solo (adivinanza nueva, pista); depende del ajuste «Leer en voz alta».
 function speak(t,auto){
-  if(!TTS||(auto&&!S.opts.voice))return;
+  if(!TTS||(auto&&!S.opts.tts))return;
+  clearTimeout(talkT);
   try{
     speechSynthesis.cancel();
     const u=new SpeechSynthesisUtterance(plain(t));
@@ -438,7 +439,17 @@ function speak(t,auto){
     speechSynthesis.speak(u);
   }catch(e){}
 }
-function hush(){if(TTS)try{speechSynthesis.cancel()}catch(e){}$('cat').classList.remove('talk')}
+function hush(){if(TTS)try{speechSynthesis.cancel()}catch(e){}clearTimeout(talkT);$('cat').classList.remove('talk')}
+// Sin la voz del móvil (por defecto), el gato «recita» con unos maullidos cortitos mientras mueve la boca:
+// n sílabas (pocas, para que no canse) con el tono algo cambiado en cada una, como si dijera la frase.
+let talkT=0;
+function mumble(n){
+  const c=$('cat');c.classList.add('talk');clearTimeout(talkT);talkT=setTimeout(()=>c.classList.remove('talk'),n*240+260);
+  const base=500+Math.random()*120;
+  for(let i=0;i<n;i++)sndMew(base*Math.pow(2,(Math.random()*5-2)/12),i*.24,i===n-1?.3:.16);
+}
+// Lo que el gato dice solo: con la voz del móvil si está activada; si no, maullidos.
+function recite(t,n){if(S.opts.tts&&TTS)speak(t,true);else mumble(n)}
 $('bSpk').addEventListener('click',()=>{
   if(!S)return;
   if(S.w>=0&&S.solved){const r=riddle();speak(`¡${cap(ITEMS[r[1]][1])}! ${r[4]||''}`)}
@@ -455,7 +466,7 @@ function enterWorld(w){
   if(S.last!==w){if(S.last>=0&&S.solved)commit(S,S.last);S.miss=[];S.solved=false}
   S.w=w;S.last=w;$('win').hidden=true;save();render();popBub();sndTap(2);
   if(S.solved){hush();say('happy','¡Esta ya la tenías!',1600)}
-  else{say('hello',pick(PH.enter),1400);speak(riddle()[0],true)}
+  else{say('hello',pick(PH.enter),1400);recite(riddle()[0],3)}
 }
 function home(){
   if(busy)return;
@@ -479,14 +490,14 @@ async function choose(k){
   S.miss.push(k);save();renderCtl();sndBad();vib(90);
   nope($('ctl').querySelector(`[data-k="${k}"]`));
   const m=S.miss.length===1?`Pista: ${r[3]}`:S.miss.length===3?'¡Ya solo queda una!':`${pick(PH.again)} Pista: ${r[3]}`;
-  say(S.miss.length===1?'think':'worried',m,3500);speak(m,true);
+  say(S.miss.length===1?'think':'worried',m,3500);recite(m,2);
 }
 function next(){
   if(busy||S.w<0||!S.solved)return;
   const w=S.w,st=commit(S,w);
   if(st>=0){S.w=-1;save();hush();render();showWin(w,st);return}
   save();render();popBub();sndTap(4);
-  say('hello',pick(PH.next),1400);speak(riddle()[0],true);
+  say('hello',pick(PH.next),1400);recite(riddle()[0],3);
 }
 $('ctl').addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b||b.disabled)return;
@@ -529,10 +540,10 @@ $('bHelp').addEventListener('click',openHelp);
 $('bHelpOk').addEventListener('click',()=>{$('help').hidden=true;if(!S)return;if(!S.seen){S.seen=true;save()}if(S.w<0)say('hello',pick(PH.map),1600)});
 $('rowVib').hidden=!('vibrate' in navigator); // iPhone/iPad no tienen vibración web
 $('rowVoice').hidden=!TTS;
-$('bSet').addEventListener('click',()=>{if(busy)return;$('oVoice').checked=S.opts.voice;$('oSound').checked=S.opts.sound;$('oVib').checked=S.opts.vib;$('oAll').checked=S.opts.all;$('bReset').textContent='Empezar de cero';$('bReset').classList.remove('warn');$('set').hidden=false});
+$('bSet').addEventListener('click',()=>{if(busy)return;$('oVoice').checked=S.opts.tts;$('oSound').checked=S.opts.sound;$('oVib').checked=S.opts.vib;$('oAll').checked=S.opts.all;$('bReset').textContent='Empezar de cero';$('bReset').classList.remove('warn');$('set').hidden=false});
 $('bClose').addEventListener('click',()=>{$('set').hidden=true});
 for(const v of['set','help'])$(v).addEventListener('click',e=>{if(e.target.id===v)$(v).hidden=true});
-$('oVoice').addEventListener('change',e=>{S.opts.voice=e.target.checked;save();if(S.opts.voice)speak('¡Hola! Yo te leo las adivinanzas.');else hush()}); // al activarla, una muestra
+$('oVoice').addEventListener('change',e=>{S.opts.tts=e.target.checked;save();if(S.opts.tts)speak('¡Hola! Yo te leo las adivinanzas.');else{hush();mumble(2)}}); // al cambiarlo, una muestra
 $('oSound').addEventListener('change',e=>{S.opts.sound=e.target.checked;save();if(S.opts.sound){audio(true);sndRight(.5)}}); // al activarlo suena una muestra
 $('oVib').addEventListener('change',e=>{S.opts.vib=e.target.checked;save();vib(40)});
 $('oAll').addEventListener('change',e=>{if(busy)return;S.opts.all=e.target.checked;save();render()});
@@ -583,6 +594,15 @@ function sndWin(){[523,659,784,1047,1319].forEach((f,i)=>tone(f,{t:i*.09,d:.45,t
 // Fallo o mundo cerrado: golpecito grave.
 function sndBad(){tone(150,{f2:90,d:.13,v:.3})}
 // Maullido: sierra filtrada con un filtro que va de "i" a "au" y tono que sube y baja.
+// Maullido cortito para recitar: como sndMeow pero más breve y flojo; f es el tono, t cuándo empieza y d cuánto dura.
+function sndMew(f,t,d){
+  const a=audio();if(!a)return;
+  const t0=a.currentTime+t,o=a.createOscillator(),bp=a.createBiquadFilter(),g=a.createGain();
+  o.type='sawtooth';o.frequency.setValueAtTime(f,t0);o.frequency.linearRampToValueAtTime(f*1.4,t0+d*.3);o.frequency.linearRampToValueAtTime(f*1.05,t0+d);
+  bp.type='bandpass';bp.Q.value=5;bp.frequency.setValueAtTime(1600,t0);bp.frequency.linearRampToValueAtTime(2200,t0+d*.3);bp.frequency.linearRampToValueAtTime(1000,t0+d);
+  g.gain.setValueAtTime(0,t0);g.gain.linearRampToValueAtTime(.3,t0+.03);g.gain.setValueAtTime(.3,t0+d*.6);g.gain.exponentialRampToValueAtTime(.001,t0+d);
+  o.connect(bp);bp.connect(g);g.connect(OUT);o.start(t0);o.stop(t0+d+.03);
+}
 function sndMeow(){
   const a=audio();if(!a)return;
   const t0=a.currentTime,d=.5,o=a.createOscillator(),bp=a.createBiquadFilter(),g=a.createGain();
