@@ -1,0 +1,831 @@
+{
+  "respuestas": {
+    "pera": ["🍐", "la pera"],
+    "manzana": ["🍎", "la manzana"],
+    "platano": ["🍌", "el plátano"],
+    "uvas": ["🍇", "las uvas"],
+    "limon": ["🍋", "el limón"],
+    "naranja": ["🍊", "la naranja"],
+    "pina": ["🍍", "la piña"],
+    "fresa": ["🍓", "la fresa"],
+    "coco": ["🥥", "el coco"],
+    "melocoton": ["🍑", "el melocotón"],
+    "sandia": ["🍉", "la sandía"],
+    "melon": ["🍈", "el melón"],
+    "kiwi": ["🥝", "el kiwi"],
+    "zanahoria": ["🥕", "la zanahoria"],
+    "maiz": ["🌽", "el maíz"],
+    "pepino": ["🥒", "el pepino"],
+    "cebolla": ["🧅", "la cebolla"],
+    "patata": ["🥔", "la patata"],
+    "tomate": ["🍅", "el tomate"],
+    "cerezas": ["🍒", "las cerezas"],
+    "aguacate": ["🥑", "el aguacate"],
+    "ajo": ["🧄", "el ajo"],
+    "lechuga": ["🥬", "la lechuga"],
+    "cacahuete": ["🥜", "el cacahuete"],
+    "gato": ["🐱", "el gato"],
+    "perro": ["🐶", "el perro"],
+    "raton": ["🐭", "el ratón"],
+    "conejo": ["🐰", "el conejo"],
+    "lobo": ["🐺", "el lobo"],
+    "zorro": ["🦊", "el zorro"],
+    "vaca": ["🐮", "la vaca"],
+    "oveja": ["🐑", "la oveja"],
+    "cerdo": ["🐷", "el cerdo"],
+    "caballo": ["🐴", "el caballo"],
+    "gallina": ["🐔", "la gallina"],
+    "pato": ["🦆", "el pato"],
+    "pajaro": ["🐦", "el pájaro"],
+    "pollito": ["🐤", "el pollito"],
+    "caracol": ["🐌", "el caracol"],
+    "tortuga": ["🐢", "la tortuga"],
+    "gusano": ["🐛", "el gusano"],
+    "cangrejo": ["🦀", "el cangrejo"],
+    "cabra": ["🐐", "la cabra"],
+    "cebra": ["🦓", "la cebra"],
+    "pinguino": ["🐧", "el pingüino"],
+    "elefante": ["🐘", "el elefante"],
+    "jirafa": ["🦒", "la jirafa"],
+    "rinoceronte": ["🦏", "el rinoceronte"],
+    "leon": ["🦁", "el león"],
+    "tigre": ["🐯", "el tigre"],
+    "oso": ["🐻", "el oso"],
+    "mono": ["🐒", "el mono"],
+    "ardilla": ["🐿️", "la ardilla"],
+    "rana": ["🐸", "la rana"],
+    "abeja": ["🐝", "la abeja"],
+    "mariposa": ["🦋", "la mariposa"],
+    "mariquita": ["🐞", "la mariquita"],
+    "hormiga": ["🐜", "la hormiga"],
+    "arana": ["🕷️", "la araña"],
+    "pez": ["🐟", "el pez"],
+    "pulpo": ["🐙", "el pulpo"],
+    "buho": ["🦉", "el búho"],
+    "cisne": ["🦢", "el cisne"],
+    "cocodrilo": ["🐊", "el cocodrilo"],
+    "serpiente": ["🐍", "la serpiente"],
+    "murcielago": ["🦇", "el murciélago"],
+    "ballena": ["🐳", "la ballena"],
+    "tiburon": ["🦈", "el tiburón"],
+    "reloj": ["⏰", "el reloj"],
+    "telefono": ["📱", "el teléfono"],
+    "libro": ["📖", "el libro"],
+    "llave": ["🔑", "la llave"],
+    "llaves": ["🔑", "las llaves"],
+    "silla": ["🪑", "la silla"],
+    "cama": ["🛏️", "la cama"],
+    "sofa": ["🛋️", "el sofá"],
+    "paraguas": ["☂️", "el paraguas"],
+    "gorra": ["🧢", "la gorra"],
+    "bota": ["👢", "la bota"],
+    "vela": ["🕯️", "la vela"],
+    "bombilla": ["💡", "la bombilla"],
+    "linterna": ["🔦", "la linterna"],
+    "lapiz": ["✏️", "el lápiz"],
+    "tijeras": ["✂️", "las tijeras"],
+    "pincel": ["🖌️", "el pincel"],
+    "gafas": ["👓", "las gafas"],
+    "banera": ["🛁", "la bañera"],
+    "taza": ["☕", "la taza"],
+    "television": ["📺", "la televisión"],
+    "candado": ["🔒", "el candado"],
+    "puerta": ["🚪", "la puerta"],
+    "sol": ["☀️", "el sol"],
+    "luna": ["🌙", "la luna"],
+    "estrella": ["⭐", "las estrellas"],
+    "arcoiris": ["🌈", "el arcoíris"],
+    "nube": ["☁️", "la nube"],
+    "nieve": ["❄️", "la nieve"],
+    "helado": ["🍦", "el helado"],
+    "viento": ["🌬️", "el viento"],
+    "lluvia": ["🌧️", "la lluvia"],
+    "rayo": ["⚡", "el rayo"],
+    "arbol": ["🌳", "el árbol"],
+    "flor": ["🌸", "la flor"],
+    "fuego": ["🔥", "el fuego"],
+    "planta": ["🌱", "la planta"],
+    "mar": ["🌊", "el mar"],
+    "isla": ["🏝️", "la isla"],
+    "girasol": ["🌻", "el girasol"],
+    "margarita": ["🌼", "la margarita"],
+    "tulipan": ["🌷", "el tulipán"],
+    "ojos": ["👀", "los ojos"],
+    "orejas": ["👂", "las orejas"],
+    "nariz": ["👃", "la nariz"],
+    "boca": ["👄", "la boca"],
+    "dientes": ["🦷", "los dientes"],
+    "mano": ["✋", "la mano"],
+    "pie": ["🦶", "el pie"],
+    "guantes": ["🧤", "los guantes"],
+    "zapatos": ["👟", "los zapatos"],
+    "calcetines": ["🧦", "los calcetines"],
+    "bufanda": ["🧣", "la bufanda"],
+    "corbata": ["👔", "la corbata"],
+    "lengua": ["👅", "la lengua"],
+    "oscuridad": ["🌑", "la oscuridad"],
+    "montana": ["⛰️", "la montaña"],
+    "globo": ["🎈", "el globo"],
+    "piano": ["🎹", "el piano"],
+    "guitarra": ["🎸", "la guitarra"],
+    "tambor": ["🥁", "el tambor"],
+    "violin": ["🎻", "el violín"],
+    "huevo": ["🥚", "el huevo"],
+    "regalo": ["🎁", "el regalo"],
+    "silencio": ["🤫", "el silencio"],
+    "nombre": ["📛", "tu nombre"],
+    "casa": ["🏠", "la casa"],
+    "coche": ["🚗", "el coche"],
+    "campana": ["🔔", "la campana"],
+    "trompeta": ["🎺", "la trompeta"],
+    "anillo": ["💍", "el anillo"],
+    "rosquilla": ["🍩", "la rosquilla"],
+    "pelota": ["⚽", "la pelota"],
+    "cuchara": ["🥄", "la cuchara"],
+    "tenedor": ["🍴", "el tenedor"],
+    "plato": ["🍽️", "el plato"]
+  },
+  "mundos": [
+    {
+      "nombre": "Frutas",
+      "emoji": "🍎",
+      "adivinanzas": [
+      {
+        "texto": "Blanca por dentro,\nverde por fuera.\nSi no lo adivinas,\nespera.",
+        "respuesta": "pera",
+        "otras": "manzana platano uvas",
+        "pista": "Escucha la última palabra: ¡la respuesta está dentro!",
+        "explicacion": "Es-PERA: ¡la pera estaba escondida!"
+      },
+      {
+        "texto": "Oro parece,\nplata no es.\nAbre la cortina\ny verás lo que es.",
+        "respuesta": "platano",
+        "otras": "limon naranja pina",
+        "pista": "Junta «plata» y «no es»…",
+        "explicacion": "PLATA-NO-ES: ¡el plátano!"
+      },
+      {
+        "texto": "Tengo corona y no soy rey,\ntengo escamas y no soy pez.\n¿Qué fruta es?",
+        "respuesta": "pina",
+        "otras": "fresa coco uvas",
+        "pista": "Es grande, dulce y lleva hojas en la cabeza"
+      },
+      {
+        "texto": "Me llamo igual\nque mi color,\ny si me exprimes,\n¡qué zumo mejor!",
+        "respuesta": "naranja",
+        "otras": "limon manzana melocoton",
+        "pista": "Mi color está entre el rojo y el amarillo"
+      },
+      {
+        "texto": "Verde por fuera,\nroja por dentro,\ncon pepitas negras\ny agua en el centro.",
+        "respuesta": "sandia",
+        "otras": "melon kiwi manzana",
+        "pista": "Es enorme y se come mucho en verano"
+      },
+      {
+        "texto": "Crezco bajo tierra,\nsoy larga y naranja,\ny los conejos\nme comen con ganas.",
+        "respuesta": "zanahoria",
+        "otras": "maiz pepino platano",
+        "pista": "Arriba tiene un penacho de hojas verdes"
+      },
+      {
+        "texto": "Tengo capas y más capas,\nsoy redonda y pico un poco,\ny si me cortas,\n¡te hago llorar como un loco!",
+        "respuesta": "cebolla",
+        "otras": "patata tomate manzana",
+        "pista": "Se usa para cocinar y hace llorar al cortarla"
+      },
+      {
+        "texto": "Vamos juntas en racimo,\nverdes o moradas,\ny en Nochevieja nos comen\nuna en cada campanada.",
+        "respuesta": "uvas",
+        "otras": "cerezas fresa manzana",
+        "pista": "Se comen doce al terminar el año"
+      },
+      {
+        "texto": "Roja como un corazón,\ncon puntitos por fuera\ny una coronita verde;\n¡con nata soy la primera!",
+        "respuesta": "fresa",
+        "otras": "cerezas tomate manzana",
+        "pista": "Mis semillitas están por fuera"
+      },
+      {
+        "texto": "Amarillo por fuera,\nácido por dentro;\nsi me chupas,\n¡pones cara de lamento!",
+        "respuesta": "limon",
+        "otras": "platano pera pina",
+        "pista": "Es muy, muy ácido"
+      },
+      {
+        "texto": "Tengo granos amarillos\ny me tapo con hojas;\nsi me calientas, salto\ny me hago palomitas.",
+        "respuesta": "maiz",
+        "otras": "zanahoria platano pepino",
+        "pista": "Lo comes en el cine"
+      },
+      {
+        "texto": "Peludo por fuera,\nblanco por dentro,\ny con agua dulce\nescondida en el centro.",
+        "respuesta": "coco",
+        "otras": "kiwi patata pina",
+        "pista": "Crece en lo alto de las palmeras"
+      },
+      {
+        "texto": "Soy rojo y redondo,\nen la ensalada estoy,\ny si me aplastas,\nen salsa me convierto hoy.",
+        "respuesta": "tomate",
+        "otras": "manzana cerezas naranja",
+        "pista": "Con él se hace el ketchup"
+      }
+      ]
+    },
+    {
+      "nombre": "La granja",
+      "emoji": "🐮",
+      "adivinanzas": [
+      {
+        "texto": "Tengo bigotes\ny no soy señor;\ndigo «miau»\ny me gusta el calor.",
+        "respuesta": "gato",
+        "otras": "perro raton conejo",
+        "pista": "¡Mírame bien a mí!",
+        "explicacion": "¡Un gato, como yo! ¡Miau!"
+      },
+      {
+        "texto": "Mueve la cola\ncuando está contento,\nguarda la casa\ny ladra al momento.",
+        "respuesta": "perro",
+        "otras": "gato lobo zorro",
+        "pista": "Le encanta roer un hueso"
+      },
+      {
+        "texto": "En el prado como hierba,\ntengo manchas y digo «muuu»,\ny la leche del desayuno\nte la doy a ti, ¡a tu salud!",
+        "respuesta": "vaca",
+        "otras": "oveja cerdo caballo",
+        "pista": "Es grande y la ordeñan para sacar leche"
+      },
+      {
+        "texto": "Pongo huevos cada día\ny cacareo con alegría.",
+        "respuesta": "gallina",
+        "otras": "pato pajaro pollito",
+        "pista": "Vive en el corral y dice «coc, coc»"
+      },
+      {
+        "texto": "Salgo de un huevo,\nsoy pequeño y amarillo,\ny «pío, pío, pío»\ndigo muy bajito.",
+        "respuesta": "pollito",
+        "otras": "gallina pato pajaro",
+        "pista": "Es el bebé de la gallina"
+      },
+      {
+        "texto": "Lleva su casa a cuestas,\ncamina sin una pata\ny va dejando su huella\ncomo un hilito de plata.",
+        "respuesta": "caracol",
+        "otras": "tortuga gusano cangrejo",
+        "pista": "Es muy lento y sale cuando llueve"
+      },
+      {
+        "texto": "Me cortan la lana\npara hacer jerséis,\ny cuando me llaman\nyo digo «beee».",
+        "respuesta": "oveja",
+        "otras": "cabra vaca cerdo",
+        "pista": "Va con muchas amigas y la cuida un pastor"
+      },
+      {
+        "texto": "Rosa y regordete,\nme revuelco en el barro;\ntengo la nariz redonda\ny el rabito rizado.",
+        "respuesta": "cerdo",
+        "otras": "oveja perro raton",
+        "pista": "Dice «oinc, oinc»"
+      },
+      {
+        "texto": "Tengo crin y cuatro patas,\ncorro por el campo,\ny si te subes encima,\n¡al galope te llevo!",
+        "respuesta": "caballo",
+        "otras": "cebra vaca perro",
+        "pista": "Le dicen «¡arre!» para que ande"
+      },
+      {
+        "texto": "Nado en el estanque\ncon mis patas palmeadas;\ntengo el pico planito\ny digo «cua, cua».",
+        "respuesta": "pato",
+        "otras": "gallina pinguino pollito",
+        "pista": "Dice «cua, cua»"
+      },
+      {
+        "texto": "Pequeño y gris,\ncon cola larguita;\nme encanta el queso\ny el gato me persigue.",
+        "respuesta": "raton",
+        "otras": "gato conejo cerdo",
+        "pista": "Dice «iii, iii» y vive en un agujerito"
+      },
+      {
+        "texto": "Orejas largas,\nrabito de algodón;\nsalto y salto\ny como zanahorias a montón.",
+        "respuesta": "conejo",
+        "otras": "raton gato oveja",
+        "pista": "Da saltos y vive en una madriguera"
+      }
+      ]
+    },
+    {
+      "nombre": "Animales",
+      "emoji": "🦁",
+      "adivinanzas": [
+      {
+        "texto": "Orejas enormes,\ntrompa muy larga;\nsoy el más grande\nde toda la sabana.",
+        "respuesta": "elefante",
+        "otras": "jirafa rinoceronte leon",
+        "pista": "Con la trompa me echo agua como una ducha"
+      },
+      {
+        "texto": "Tengo el cuello tan largo\nque como las hojas\nde los árboles más altos,\n¡y estoy llena de manchas!",
+        "respuesta": "jirafa",
+        "otras": "cebra elefante caballo",
+        "pista": "Es el animal más alto del mundo"
+      },
+      {
+        "texto": "Tengo melena\ny soy el rey de la selva;\ncuando rujo,\n¡todo el mundo tiembla!",
+        "respuesta": "leon",
+        "otras": "tigre gato oso",
+        "pista": "Ruge muy fuerte: «¡grrroar!»"
+      },
+      {
+        "texto": "Salto de rama en rama,\nhago muecas sin parar,\ny los plátanos\nme encanta zampar.",
+        "respuesta": "mono",
+        "otras": "ardilla leon oso",
+        "pista": "Se parece un poco a nosotros"
+      },
+      {
+        "texto": "Voy despacito, despacito,\ny cuando tengo miedo\nme escondo en mi casita\nde caparazón.",
+        "respuesta": "tortuga",
+        "otras": "caracol cangrejo rana",
+        "pista": "Puede vivir muchísimos años"
+      },
+      {
+        "texto": "Zumba que te zumba,\nvoy de flor en flor,\ny con lo que recojo\nhago algo dulce, ¡qué sabor!",
+        "respuesta": "abeja",
+        "otras": "mariposa mariquita hormiga",
+        "pista": "Hace la miel"
+      },
+      {
+        "texto": "Primero fui gusanito,\ndespués dormí en mi capullo,\ny ahora vuelo por el jardín\ncon alas de colores.",
+        "respuesta": "mariposa",
+        "otras": "abeja mariquita pajaro",
+        "pista": "Sus alas tienen muchos colores"
+      },
+      {
+        "texto": "Tengo ocho patas,\ntejo y tejo sin parar,\ny en mi red de hilo\nlas moscas vienen a dar.",
+        "respuesta": "arana",
+        "otras": "hormiga mariquita cangrejo",
+        "pista": "Teje una tela muy fina"
+      },
+      {
+        "texto": "Vivo en el agua,\nno tengo pies ni manos,\nnado con aletas\ny me gusta ir en bancos.",
+        "respuesta": "pez",
+        "otras": "pulpo pato tortuga",
+        "pista": "Lo puedes tener en una pecera"
+      },
+      {
+        "texto": "Visto de blanco y negro\ncomo un señor elegante;\nnado muy bien en el hielo,\npero volar, ¡ni un instante!",
+        "respuesta": "pinguino",
+        "otras": "pato buho cisne",
+        "pista": "Camina como si bailara"
+      },
+      {
+        "texto": "Boca enorme,\ndientes a montones;\nen el río me escondo\ncomo un tronco, ¡y a mordiscones!",
+        "respuesta": "cocodrilo",
+        "otras": "serpiente tortuga pez",
+        "pista": "Es verde y tiene la piel muy dura"
+      },
+      {
+        "texto": "De día duermo,\nde noche vigilo;\ntengo los ojos muy grandes\ny digo «uh, uh».",
+        "respuesta": "buho",
+        "otras": "pinguino pajaro murcielago",
+        "pista": "Puede girar muchísimo la cabeza"
+      },
+      {
+        "texto": "Soy el animal más grande\nque vive en el mar,\ny por un agujero en la cabeza\nagua suelo echar.",
+        "respuesta": "ballena",
+        "otras": "pez pulpo tiburon",
+        "pista": "Canta canciones bajo el agua"
+      },
+      {
+        "texto": "No tengo patas\ny me arrastro por el suelo;\nsi me enfado, hago «sss»\ny te enseño la lengua.",
+        "respuesta": "serpiente",
+        "otras": "cocodrilo gusano caracol",
+        "pista": "Es larga, larga y se enrosca"
+      }
+      ]
+    },
+    {
+      "nombre": "En casa",
+      "emoji": "🏠",
+      "adivinanzas": [
+      {
+        "texto": "Tengo agujas\ny no sé coser;\ntengo números\ny no sé leer.",
+        "respuesta": "reloj",
+        "otras": "telefono libro llave",
+        "pista": "Hace «tic, tac»"
+      },
+      {
+        "texto": "Tengo cuatro patas\ny no puedo andar;\ntengo respaldo\ny te puedes sentar.",
+        "respuesta": "silla",
+        "otras": "cama sofa caballo",
+        "pista": "La encuentras junto a la mesa"
+      },
+      {
+        "texto": "Abro y cierro puertas\nsin ser portero;\nsoy chiquita, de metal,\ny tengo dientes de acero.",
+        "respuesta": "llave",
+        "otras": "candado tijeras reloj",
+        "pista": "Entra en la cerradura"
+      },
+      {
+        "texto": "Cuando llueve me abres,\ncuando sale el sol me cierras;\nsin mí, en la tormenta,\nte mojas hasta las orejas.",
+        "respuesta": "paraguas",
+        "otras": "gorra nube bota",
+        "pista": "Tiene un mango para agarrarlo"
+      },
+      {
+        "texto": "Cuanto más alumbro,\nmás pequeña me hago;\nen las tartas de cumpleaños\nme soplas de un trago.",
+        "respuesta": "vela",
+        "otras": "bombilla linterna sol",
+        "pista": "Tiene una llamita en la punta"
+      },
+      {
+        "texto": "Cuelgo del techo\ny no soy araña;\nsi tocas el interruptor,\nla noche se apaga.",
+        "respuesta": "bombilla",
+        "otras": "vela linterna sol",
+        "pista": "Da luz con electricidad"
+      },
+      {
+        "texto": "Tengo hojas\ny no soy árbol;\ntengo lomo\ny no soy caballo.",
+        "respuesta": "libro",
+        "otras": "arbol caballo lapiz",
+        "pista": "Dentro tiene cuentos"
+      },
+      {
+        "texto": "Tengo punta y no pincho,\nescribo sin tener manos,\ny si me equivoco,\nla goma me echa una mano.",
+        "respuesta": "lapiz",
+        "otras": "tijeras libro pincel",
+        "pista": "Se le saca punta con un sacapuntas"
+      },
+      {
+        "texto": "Somos dos hermanas\ncon un ojo cada una;\nabrimos la boca y cortamos\npapel como ninguna.",
+        "respuesta": "tijeras",
+        "otras": "lapiz llave gafas",
+        "pista": "Las usas en manualidades, ¡con cuidado!"
+      },
+      {
+        "texto": "Tengo almohada y sábanas,\nte espero cada noche,\ny cuando te acuestas en mí\nsueñas de mil colores.",
+        "respuesta": "cama",
+        "otras": "silla sofa banera",
+        "pista": "Aquí duermes"
+      },
+      {
+        "texto": "Me llevas en el bolsillo,\nhablas con la abuela lejos,\nhaces fotos y vídeos,\n¡y hago «ring» cuando quiero!",
+        "respuesta": "telefono",
+        "otras": "libro reloj television",
+        "pista": "Hace «ring, ring»"
+      },
+      {
+        "texto": "Me llenas de agua y jabón,\nchapoteas con tu patito,\ny cuando sales de mí\nestás limpio y bonito.",
+        "respuesta": "banera",
+        "otras": "cama paraguas taza",
+        "pista": "Aquí te bañas"
+      }
+      ]
+    },
+    {
+      "nombre": "El cielo",
+      "emoji": "🌈",
+      "adivinanzas": [
+      {
+        "texto": "Sale por la mañana,\nse esconde por la tarde,\nnos da luz y calor\ny en el cielo arde.",
+        "respuesta": "sol",
+        "otras": "luna estrella bombilla",
+        "pista": "Es amarillo y nunca debes mirarlo fijamente"
+      },
+      {
+        "texto": "De noche salgo,\nde día me escondo;\na veces soy una rodaja\ny a veces un queso redondo.",
+        "respuesta": "luna",
+        "otras": "sol estrella nube",
+        "pista": "Los astronautas la pisaron"
+      },
+      {
+        "texto": "Muchas lamparitas\nen el cielo encendidas;\nde noche te miran\ny de día están escondidas.",
+        "respuesta": "estrella",
+        "otras": "luna sol bombilla",
+        "pista": "Brillan y parpadean por la noche"
+      },
+      {
+        "texto": "Cuando llueve y sale el sol\nme pinto en el cielo;\ntengo siete colores\ncomo un caramelo.",
+        "respuesta": "arcoiris",
+        "otras": "nube sol flor",
+        "pista": "Tiene forma de arco"
+      },
+      {
+        "texto": "Soy algodón en el cielo,\nblanca o gris me verás,\ny cuando me pongo triste,\nmis lágrimas te mojarán.",
+        "respuesta": "nube",
+        "otras": "nieve luna oveja",
+        "pista": "Si es gris, ¡coge el paraguas!"
+      },
+      {
+        "texto": "Soy blanca y muy fría,\ncaigo despacito en invierno,\ny conmigo haces muñecos\ncon nariz de zanahoria.",
+        "respuesta": "nieve",
+        "otras": "lluvia nube helado",
+        "pista": "Con ella puedes hacer bolas"
+      },
+      {
+        "texto": "Corro sin piernas,\nsilbo sin boca,\nmuevo los árboles\ny nadie me toca.",
+        "respuesta": "viento",
+        "otras": "lluvia rayo nube",
+        "pista": "Hace volar las cometas"
+      },
+      {
+        "texto": "Tengo tronco y no soy elefante,\ntengo hojas y no soy libro,\ny en mis ramas\nlos pájaros hacen su nido.",
+        "respuesta": "arbol",
+        "otras": "flor elefante libro",
+        "pista": "Da sombra en el parque"
+      },
+      {
+        "texto": "Si me das de comer, vivo;\nsi me das de beber, muero.",
+        "respuesta": "fuego",
+        "otras": "planta pez flor",
+        "pista": "Da calor en la chimenea",
+        "explicacion": "Le das leña y crece; le echas agua y se apaga"
+      },
+      {
+        "texto": "Ilumino el cielo\nen la tormenta,\ny después suena el trueno:\n¡pum, qué fuerte revienta!",
+        "respuesta": "rayo",
+        "otras": "sol estrella fuego",
+        "pista": "Es un relámpago"
+      },
+      {
+        "texto": "Grande y azul,\ncon olas y sal;\nen verano me visitas\ncon el cubo y la pala.",
+        "respuesta": "mar",
+        "otras": "lluvia nieve isla",
+        "pista": "Ahí viven los peces y las ballenas"
+      },
+      {
+        "texto": "Mi cara es amarilla,\nsiempre miro al sol,\ny de mis semillas\nsalen pipas, ¡qué sabor!",
+        "respuesta": "girasol",
+        "otras": "sol margarita tulipan",
+        "pista": "Es una flor muy alta"
+      },
+      {
+        "texto": "Caigo del cielo\nsin hacerme daño;\nmojo las calles\ny riego el campo.",
+        "respuesta": "lluvia",
+        "otras": "nieve rayo sol",
+        "pista": "Hace charcos para saltar"
+      }
+      ]
+    },
+    {
+      "nombre": "Cuerpo y ropa",
+      "emoji": "👀",
+      "adivinanzas": [
+      {
+        "texto": "Dos niñas asomadas\na sus ventanitas;\nlo ven todo\ny no dicen nada.",
+        "respuesta": "ojos",
+        "otras": "orejas nariz boca",
+        "pista": "Los cierras para dormir"
+      },
+      {
+        "texto": "Blancos y en fila,\ncortan y muelen;\nsi comes muchos caramelos,\n¡ay, cómo duelen!",
+        "respuesta": "dientes",
+        "otras": "boca nariz orejas",
+        "pista": "Te los lavas después de comer"
+      },
+      {
+        "texto": "En medio de la cara estoy,\ntengo dos agujeritos;\nhuelo las flores\ny los pasteles calentitos.",
+        "respuesta": "nariz",
+        "otras": "ojos boca orejas",
+        "pista": "Por aquí hueles"
+      },
+      {
+        "texto": "Una a cada lado,\nescuchamos sin parar;\nsi alguien te susurra,\na nosotras te lo vienen a contar.",
+        "respuesta": "orejas",
+        "otras": "ojos nariz mano",
+        "pista": "Por aquí oyes la música"
+      },
+      {
+        "texto": "Tengo cinco dedos,\nte ayudo a saludar,\na aplaudir, a pintar\ny la pelota lanzar.",
+        "respuesta": "mano",
+        "otras": "pie guantes orejas",
+        "pista": "La levantas para decir «¡hola!»"
+      },
+      {
+        "texto": "Te llevo a todas partes,\nvoy dentro del zapato,\ny si me haces cosquillas\nme río un buen rato.",
+        "respuesta": "pie",
+        "otras": "mano nariz orejas",
+        "pista": "Con ellos caminas"
+      },
+      {
+        "texto": "Siempre vamos en pareja,\ntenemos lengua y no hablamos,\ncordones para atarnos,\ny a todas partes te llevamos.",
+        "respuesta": "zapatos",
+        "otras": "calcetines guantes gorra",
+        "pista": "Te los atas antes de salir"
+      },
+      {
+        "texto": "Somos dos hermanos\nque vamos en los pies,\ndebajo de los zapatos\ny de colores, ¡ya ves!",
+        "respuesta": "calcetines",
+        "otras": "zapatos guantes bufanda",
+        "pista": "Siempre se pierde uno en la lavadora"
+      },
+      {
+        "texto": "Tengo cinco dedos\ny no tengo uñas;\nen invierno abrigo\nlas manos de quien me usa.",
+        "respuesta": "guantes",
+        "otras": "mano calcetines bufanda",
+        "pista": "Son de lana y abrigan las manos"
+      },
+      {
+        "texto": "Me enrollo en tu cuello\ncuando hace frío;\nlarga y calentita,\n¡qué abrigo tan mío!",
+        "respuesta": "bufanda",
+        "otras": "gorra guantes corbata",
+        "pista": "Es larga y de lana"
+      },
+      {
+        "texto": "Tengo dos cristales\ny dos patitas\nque se apoyan\nen tus orejitas.",
+        "respuesta": "gafas",
+        "otras": "ojos reloj gorra",
+        "pista": "Ayudan a ver mejor"
+      },
+      {
+        "texto": "Vivo en tu boca,\nsoy rosa y mojada;\npruebo los helados\ny salgo si estás enfadada.",
+        "respuesta": "lengua",
+        "otras": "dientes nariz orejas",
+        "pista": "Con ella notas si algo es dulce o salado"
+      }
+      ]
+    },
+    {
+      "nombre": "Números y letras",
+      "emoji": "🔢",
+      "adivinanzas": [
+      {
+        "texto": "Tengo bigotes y cola,\ny camino sin parar:\n¿cuántas patas tiene\nun gato como yo para andar?",
+        "respuesta": "n4",
+        "otras": "n2 n3 n6",
+        "pista": "Cuenta: dos delante y dos detrás"
+      },
+      {
+        "texto": "Parezco un patito\nnadando en el lago;\n¿qué número soy\ncon el cuello curvado?",
+        "respuesta": "n2",
+        "otras": "n5 n7 n9",
+        "pista": "Es el número de tus ojos"
+      },
+      {
+        "texto": "Soy redondo como una rosquilla;\nsi me pones detrás de otro número,\nlo hago diez veces más grande.",
+        "respuesta": "n0",
+        "otras": "n1 n6 n8",
+        "pista": "Significa «nada»"
+      },
+      {
+        "texto": "Cuenta los dedos\nde una mano:\n¿cuántos son,\nquerido hermano?",
+        "respuesta": "n5",
+        "otras": "n4 n6 n10",
+        "pista": "Uno, dos, tres…"
+      },
+      {
+        "texto": "Lunes, martes, miércoles,\njueves, viernes, sábado y domingo:\n¿cuántos días\ntiene la semana?",
+        "respuesta": "n7",
+        "otras": "n5 n6 n8",
+        "pista": "Cuéntalos con los dedos"
+      },
+      {
+        "texto": "Tri… tri… ¡triciclo!\n¿Cuántas ruedas tiene\npara que no se caiga\nel niño chico?",
+        "respuesta": "n3",
+        "otras": "n1 n2 n4",
+        "pista": "Una rueda delante y las demás detrás"
+      },
+      {
+        "texto": "Tengo una barriga redonda arriba\ny un palito debajo;\nsi me pones cabeza abajo,\nparezco otro número.",
+        "respuesta": "n9",
+        "otras": "n6 n8 n0",
+        "pista": "Voy justo antes del diez"
+      },
+      {
+        "texto": "Una araña tiene\ntantas patas como yo,\ny si me tumbo,\nsoy infinito, ¡oh!",
+        "respuesta": "n8",
+        "otras": "n6 n4 n3",
+        "pista": "Parezco dos rosquillas una encima de otra"
+      },
+      {
+        "texto": "Soy la primera\nde todas las letras;\nempiezo «abeja»\ny también «avión».",
+        "respuesta": "lA",
+        "otras": "lE lO lM",
+        "pista": "Es una vocal"
+      },
+      {
+        "texto": "Soy redonda como una rueda\ny en «oso» estoy dos veces.",
+        "respuesta": "lO",
+        "otras": "lA lC lU",
+        "pista": "Abre mucho la boca y di «ooo»"
+      },
+      {
+        "texto": "Sueno como una serpiente:\n«sss…»,\ny tengo forma\nde serpiente también.",
+        "respuesta": "lS",
+        "otras": "lZ lC lM",
+        "pista": "Está al principio de «sol»"
+      },
+      {
+        "texto": "Soy la última vocal,\nla que empieza «uva»;\ntengo forma de herradura.",
+        "respuesta": "lU",
+        "otras": "lA lI lO",
+        "pista": "A, E, I, O… ¿y?"
+      },
+      {
+        "texto": "Soy una letra delgadita\ncon un puntito encima;\nestoy en «isla»\ny en «iglú».",
+        "respuesta": "lI",
+        "otras": "lL lT lE",
+        "pista": "Es una vocal"
+      },
+      {
+        "texto": "Una docena de huevos,\n¿cuántos huevos son?\nCuenta bien, que no te engañe\nel gato dormilón.",
+        "respuesta": "n12",
+        "otras": "n6 n10 n20",
+        "pista": "Diez y dos más"
+      }
+      ]
+    },
+    {
+      "nombre": "Para mayores",
+      "emoji": "🧠",
+      "adivinanzas": [
+      {
+        "texto": "Agua pasa por mi casa,\ncate de mi corazón.\nEl que no lo adivine\nes un burro cabezón.",
+        "respuesta": "aguacate",
+        "otras": "coco kiwi pera",
+        "pista": "Junta «agua» y «cate»",
+        "explicacion": "AGUA-CATE: ¡el aguacate!"
+      },
+      {
+        "texto": "Ya ves, ya ves,\nqué claro es.\nAdivina lo que es.",
+        "respuesta": "llaves",
+        "otras": "candado puerta reloj",
+        "pista": "Dilo deprisa: «ya-ves»",
+        "explicacion": "«Ya ves» suena igual que «llaves»"
+      },
+      {
+        "texto": "Tiene dientes y no come,\ntiene cabeza y no es hombre.",
+        "respuesta": "ajo",
+        "otras": "cebolla patata zanahoria",
+        "pista": "Dicen que espanta a los vampiros",
+        "explicacion": "Una cabeza de ajo tiene muchos dientes"
+      },
+      {
+        "texto": "Cuanto más grande,\nmenos se ve.",
+        "respuesta": "oscuridad",
+        "otras": "montana ballena globo",
+        "pista": "Aparece cuando apagas la luz"
+      },
+      {
+        "texto": "Tiene ojos y no ve,\ntiene agua y no la bebe,\ntiene carne y no la come,\ntiene barba y no es hombre.",
+        "respuesta": "coco",
+        "otras": "pina melon aguacate",
+        "pista": "Cae de las palmeras",
+        "explicacion": "Tiene tres «ojitos», agua dentro, pulpa blanca y pelos por fuera"
+      },
+      {
+        "texto": "Cien amigos tengo,\ntodos en una tabla;\nsi yo no los toco,\nellos no me hablan.",
+        "respuesta": "piano",
+        "otras": "guitarra libro tambor",
+        "pista": "Sus amigos son las teclas"
+      },
+      {
+        "texto": "Una cajita chiquitita,\nblanca como la cal;\ntodos la saben abrir,\nnadie la sabe cerrar.",
+        "respuesta": "huevo",
+        "otras": "cacahuete regalo coco",
+        "pista": "Lo pone la gallina"
+      },
+      {
+        "texto": "En el campo me crié,\natada con verdes lazos;\naquel que llora por mí\nme está partiendo en pedazos.",
+        "respuesta": "cebolla",
+        "otras": "ajo patata lechuga",
+        "pista": "Hace llorar al cortarla"
+      },
+      {
+        "texto": "Si lo nombro,\nlo rompo.",
+        "respuesta": "silencio",
+        "otras": "huevo globo regalo",
+        "pista": "Shhh…",
+        "explicacion": "En cuanto dices «silencio», ya no lo hay"
+      },
+      {
+        "texto": "Me rascan continuamente\nde forma muy placentera;\nmi voz es muy bien timbrada\ny mi cuerpo es de madera.",
+        "respuesta": "guitarra",
+        "otras": "piano tambor violin",
+        "pista": "Tiene seis cuerdas"
+      },
+      {
+        "texto": "Es tuyo,\npero los demás\nlo usan\nmás que tú.",
+        "respuesta": "nombre",
+        "otras": "telefono casa coche",
+        "pista": "Te llaman con él"
+      },
+      {
+        "texto": "Una vieja con un diente\nque llama a toda la gente.",
+        "respuesta": "campana",
+        "otras": "reloj telefono trompeta",
+        "pista": "Suena «din, don» en la torre"
+      },
+      {
+        "texto": "Redondo, redondo,\nbarril sin fondo.",
+        "respuesta": "anillo",
+        "otras": "rosquilla reloj pelota",
+        "pista": "Se lleva en un dedo"
+      },
+      {
+        "texto": "Sube llena\ny baja vacía;\nsi no se da prisa,\nla sopa se enfría.",
+        "respuesta": "cuchara",
+        "otras": "tenedor taza plato",
+        "pista": "La usas para la sopa"
+      }
+      ]
+    }
+  ]
+}
